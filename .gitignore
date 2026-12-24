@@ -1,0 +1,9 @@
+bin/
+dist/
+.idea/
+.vs/
+.claude/settings.local.json
+CLAUDE.local.md
+*.7z
+*.zip
+*.rar
